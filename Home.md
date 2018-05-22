@@ -1,4 +1,4 @@
-Welcome to the EF-SoftDelete wiki!
+## # Welcome to the EF-SoftDelete wiki!
 
 This code is a simple Entity Framework extension method on > **DbSet<TEntity>** named > **Delete** .
 
